@@ -132,7 +132,6 @@
       </div>
 
       <nav class="hidden lg:flex items-center gap-6 font-mono text-xs uppercase tracking-wider text-[#5C3D28]">
-        <a href="#top" onclick="triggerRobotReaction('packet')" class="hover:text-[#3A2618] hover:underline underline-offset-4" data-i18n="navLab">Systems Lab</a>
         <a href="#projects" onclick="triggerRobotReaction('experience')" class="hover:text-[#3A2618] hover:underline underline-offset-4" data-i18n="navExp">Experience</a>
         <a href="#ai-lab" class="hover:text-[#3A2618] hover:underline underline-offset-4">AI Lab</a>
         <a href="#education" onclick="triggerRobotReaction('education')" class="hover:text-[#3A2618] hover:underline underline-offset-4" data-i18n="navEdu">Academic</a>
@@ -222,119 +221,22 @@
           <div class="max-w-2xl">
             <div id="robotBubble" class="bubble-animate inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-[#3A2618] text-[#F7F5F0] font-mono text-xs sm:text-sm font-semibold shadow-xs mb-2.5">
               <span class="w-2 h-2 rounded-full bg-cyan-400 shrink-0"></span>
-              <span id="robotSpeechText">I build thoughtful systems across AI, data science, and cybersecurity.</span>
+              <span id="robotSpeechText">I study computer science and AI, with a focus on practical software and security.</span>
             </div>
 
             <h1 id="heroName" class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-[#3A2618]">
               Urielle Hanna Soulama
             </h1>
             <p class="mt-1.5 text-sm sm:text-base text-[#5C3D28] leading-relaxed" data-i18n="heroSubtitle">
-              Computer Science and AI engineering student at <strong>Institut 2iE</strong>, with a B.Sc. in Telecommunications and Computer Science from <strong>ESMT</strong>. I work across applied AI, data science, cybersecurity, and digital forensics, and co-founded <strong>GUUNDI</strong>, a mobile security initiative serving around 300 daily users.
+              Computer Science and AI engineering student at <strong>Institut 2iE</strong>, with a B.Sc. in Telecommunications and Computer Science from <strong>ESMT</strong>. My interests include data science, cybersecurity, and digital forensics. I co-founded <strong>GUUNDI</strong>, a mobile security initiative serving around 300 daily users.
             </p>
           </div>
         </div>
 
-        <!-- Quick Controls -->
         <div class="flex flex-wrap lg:flex-col gap-2.5 shrink-0 w-full lg:w-auto justify-center">
-          <button onclick="sendPacketFrame()" class="px-4 py-2.5 rounded-xl bg-[#5C3D28] hover:bg-[#3A2618] text-white font-mono text-xs font-semibold shadow-2xs transition-all flex items-center justify-center gap-2">
-            <span data-i18n="sendPacketBtn">Run simulation</span>
-          </button>
           <a href="#projects" onclick="triggerRobotReaction('experience')" class="px-4 py-2.5 rounded-xl bg-[#EFECE4] hover:bg-[#E2DBD0] border border-[#D6C7B2] text-[#3A2618] font-mono text-xs font-semibold text-center transition-colors" data-i18n="viewProjectsBtn">
             View Experience ↓
           </a>
-        </div>
-      </div>
-
-      <div class="card-surface rounded-3xl p-5 sm:p-7">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-[#E6DDD0]">
-          <div>
-            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-[#8A5A36]">
-              INTERACTIVE NETWORK SYSTEMS SIMULATION · LAYER 3 / LAYER 4
-            </span>
-            <h2 class="font-display text-lg sm:text-2xl font-bold text-[#3A2618] mt-0.5" data-i18n="packetLabTitle">
-              Network Routing &amp; Packet Inspector
-            </h2>
-          </div>
-
-          <!-- Frame Type Selector -->
-          <div class="flex flex-wrap items-center gap-1.5 font-mono text-xs">
-            <button onclick="selectFrameType('tls')" data-ft="tls" class="ft-btn px-3 py-1.5 rounded-lg bg-[#3A2618] text-white font-semibold">TLS / SSO</button>
-            <button onclick="selectFrameType('dfir')" data-ft="dfir" class="ft-btn px-3 py-1.5 rounded-lg bg-[#EFECE4] hover:bg-[#E2DBD0] text-[#5C3D28]">DFIR + EVM</button>
-            <button onclick="selectFrameType('ml')" data-ft="ml" class="ft-btn px-3 py-1.5 rounded-lg bg-[#EFECE4] hover:bg-[#E2DBD0] text-[#5C3D28]">PyTorch RPC</button>
-            <button onclick="selectFrameType('guundi')" data-ft="guundi" class="ft-btn px-3 py-1.5 rounded-lg bg-[#EFECE4] hover:bg-[#E2DBD0] text-[#5C3D28]">GUUNDI Alert</button>
-            <button onclick="sendPacketFrame()" class="px-3.5 py-1.5 rounded-lg bg-[#0F766E] hover:bg-teal-800 text-white font-semibold transition-colors" data-i18n="transmitShort">
-              Transmit ↻
-            </button>
-          </div>
-        </div>
-
-        <!-- 4 Network Hops + Animated Wire Canvas -->
-        <div class="mt-5 grid grid-cols-2 lg:grid-cols-4 gap-3">
-          <button onclick="inspectHop(0)" id="hopBtn-0" class="hop-node p-3.5 rounded-2xl bg-white border-2 border-[#5C3D28] text-left transition-all">
-            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-[#8A5A36]">
-              <span>HOP 0 · CLIENT</span>
-              <span>10.20.1.14</span>
-            </div>
-            <div class="font-display font-bold text-sm text-[#3A2618] mt-1">2iE / ESMT Host</div>
-            <div class="font-mono text-[11px] text-[#0F766E] mt-0.5">Ouagadougou · Eth0</div>
-          </button>
-
-          <button onclick="inspectHop(1)" id="hopBtn-1" class="hop-node p-3.5 rounded-2xl bg-[#EFECE4]/70 hover:bg-white border border-[#D6C7B2] text-left transition-all">
-            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-[#8A5A36]">
-              <span>HOP 1 · RELAY</span>
-              <span>172.16.4.1</span>
-            </div>
-            <div class="font-display font-bold text-sm text-[#3A2618] mt-1">Edge &amp; RBAC Gate</div>
-            <div class="font-mono text-[11px] text-[#5C3D28] mt-0.5">TLS 1.3 · Firewall</div>
-          </button>
-
-          <button onclick="inspectHop(2)" id="hopBtn-2" class="hop-node p-3.5 rounded-2xl bg-[#EFECE4]/70 hover:bg-white border border-[#D6C7B2] text-left transition-all">
-            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-[#8A5A36]">
-              <span>HOP 2 · RELAY</span>
-              <span>10.80.12.9</span>
-            </div>
-            <div class="font-display font-bold text-sm text-[#3A2618] mt-1">AI &amp; DFIR Engine</div>
-            <div class="font-mono text-[11px] text-[#5C3D28] mt-0.5">PyTorch · Volatility 3</div>
-          </button>
-
-          <button onclick="inspectHop(3)" id="hopBtn-3" class="hop-node p-3.5 rounded-2xl bg-[#EFECE4]/70 hover:bg-white border border-[#D6C7B2] text-left transition-all">
-            <div class="flex items-center justify-between font-mono text-[10px] font-bold text-[#8A5A36]">
-              <span>HOP 3 · EXTERNAL SERVICE</span>
-              <span>203.0.113.42</span>
-            </div>
-            <div class="font-display font-bold text-sm text-[#3A2618] mt-1">Demo Endpoint</div>
-            <div class="font-mono text-[11px] text-[#0F766E] mt-0.5">Simulated destination</div>
-          </button>
-        </div>
-
-        <!-- Live Packet Wire Canvas -->
-        <div class="w-full h-24 rounded-2xl bg-[#FFFDF9] border border-[#DFD4C4] my-4 overflow-hidden">
-          <canvas id="wireCanvas"></canvas>
-        </div>
-
-        <!-- Packet Header & Frame Dump -->
-        <div class="rounded-2xl bg-[#3A2618] text-[#F7F5F0] p-4 sm:p-5 font-mono text-xs">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-white/15">
-            <span id="frameHeaderBadge" class="text-cyan-300 font-bold">IPv4 / TCP · SRC=10.20.1.14:51420 -&gt; DST=203.0.113.42:443</span>
-            <div class="flex flex-wrap items-center gap-3">
-              <span id="liveTtlBadge" class="px-2.5 py-0.5 rounded bg-white/10 text-amber-200 font-semibold">TTL = 64</span>
-              <span id="liveRttBadge" class="text-emerald-300 font-semibold">RTT = 12.4 ms</span>
-              <span id="hopStateBadge" class="text-cyan-200">STATE: READY</span>
-            </div>
-          </div>
-
-          <div id="frameDump" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11px] sm:text-xs leading-relaxed text-[#EFECE4]">
-            <div>
-              <div class="text-[#D6C7B2] font-semibold mb-1">PACKET FIELDS &amp; ENGINEERING CONTEXT</div>
-              <div id="packetField1">• Profile: CS &amp; AI Engineering (Institut 2iE) + Network Admin &amp; Security (ESMT)</div>
-              <div id="packetField2">• Auth &amp; Security: TLS sockets, Bcrypt password hashing, B-Tree lookup, RBAC</div>
-            </div>
-            <div>
-              <div class="text-[#D6C7B2] font-semibold mb-1">HOP TELEMETRY &amp; VERIFICATION</div>
-              <div id="packetField3">• Active Hop: Hop 0 — Local interface ready for packet dispatch</div>
-              <div id="packetField4">• Checksum: 0x9F4A (VALID) · Zero-copy inspection enabled</div>
-            </div>
-          </div>
         </div>
       </div>
 
@@ -351,14 +253,13 @@
             Experience &amp; Engineering Projects
           </h2>
           <p class="text-sm text-[#5C3D28] mt-1" data-i18n="expSub">
-            Production mobile security, financial simulation, forensic automation, and applied machine learning.
+            Work in mobile security, financial transaction simulation, and digital forensics.
           </p>
         </div>
 
         <div class="flex flex-wrap gap-2 font-mono text-xs">
           <button onclick="event.stopPropagation(); setFilter('all')" data-f="all" class="flt-btn px-3.5 py-2 rounded-xl bg-[#3A2618] text-white font-semibold">All</button>
-          <button onclick="event.stopPropagation(); setFilter('cyber')" data-f="cyber" class="flt-btn px-3.5 py-2 rounded-xl bg-white border border-[#DFD4C4] text-[#5C3D28] hover:bg-[#EFECE4]">Cyber &amp; DFIR</button>
-          <button onclick="event.stopPropagation(); setFilter('ai')" data-f="ai" class="flt-btn px-3.5 py-2 rounded-xl bg-white border border-[#DFD4C4] text-[#5C3D28] hover:bg-[#EFECE4]">AI &amp; Data</button>
+          <button onclick="event.stopPropagation(); setFilter('cyber')" data-f="cyber" class="flt-btn px-3.5 py-2 rounded-xl bg-white border border-[#DFD4C4] text-[#5C3D28] hover:bg-[#EFECE4]">Cybersecurity &amp; DFIR</button>
           <button onclick="event.stopPropagation(); setFilter('it')" data-f="it" class="flt-btn px-3.5 py-2 rounded-xl bg-white border border-[#DFD4C4] text-[#5C3D28] hover:bg-[#EFECE4]">Systems &amp; Web</button>
         </div>
       </div>
@@ -395,7 +296,7 @@
     <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-8">
         <span class="font-mono text-xs font-bold text-[#0F766E] uppercase tracking-wider">02 · OPTIMIZATION LAB</span>
-        <h2 id="aiLabTitle" class="font-display text-2xl sm:text-3xl font-bold text-[#3A2618] mt-1">Watch a model learn its way downhill</h2>
+        <h2 id="aiLabTitle" class="font-display text-2xl sm:text-3xl font-bold text-[#3A2618] mt-1">Gradient descent on a loss surface</h2>
         <p class="text-sm text-[#5C3D28] mt-2 max-w-3xl">A gradient-descent journey across a loss landscape: follow the contours, the parameter updates, and the falling loss.</p>
       </div>
 
@@ -410,7 +311,7 @@
             <div class="overflow-x-auto">
               <svg id="lossLandscape" viewBox="0 0 780 540" role="img" aria-labelledby="landscapeTitle landscapeDescription" class="w-full min-w-[560px]">
                 <title id="landscapeTitle">Animated gradient descent on a three-dimensional loss surface</title>
-                <desc id="landscapeDescription">A golden ball follows gradient descent from a high-loss point along contour lines to the global minimum. Loss decreases and an illustrative accuracy proxy increases.</desc>
+                <desc id="landscapeDescription">A golden ball follows gradient descent from a high-loss point along contour lines toward the minimum of a mathematical example.</desc>
                 <defs>
                   <radialGradient id="landscapeBackground" cx="52%" cy="35%" r="85%">
                     <stop offset="0%" stop-color="#1C3447" />
@@ -458,7 +359,7 @@
               </svg>
             </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 mt-3">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
               <div class="rounded-xl bg-white/5 border border-white/10 px-3 py-2">
                 <div class="font-mono text-[9px] uppercase tracking-wide text-slate-400">Iteration</div>
                 <div id="descentIteration" class="font-display text-base font-bold text-white">0 / 36</div>
@@ -466,10 +367,6 @@
               <div class="rounded-xl bg-white/5 border border-white/10 px-3 py-2">
                 <div class="font-mono text-[9px] uppercase tracking-wide text-slate-400">Loss</div>
                 <div id="descentLoss" class="font-display text-base font-bold text-amber-200">—</div>
-              </div>
-              <div class="rounded-xl bg-white/5 border border-white/10 px-3 py-2">
-                <div class="font-mono text-[9px] uppercase tracking-wide text-slate-400">Accuracy proxy</div>
-                <div id="descentAccuracy" class="font-display text-base font-bold text-teal-200">0.0%</div>
               </div>
               <div class="rounded-xl bg-white/5 border border-white/10 px-3 py-2">
                 <div class="font-mono text-[9px] uppercase tracking-wide text-slate-400">Parameters θ₁ · θ₂</div>
@@ -482,15 +379,15 @@
             </div>
           </div>
           <p id="descentStatus" class="px-1 pt-3 text-xs text-[#5C3D28]" aria-live="polite">The ball will follow the negative gradient toward the minimum. Select Run descent to begin.</p>
-          <p class="px-1 pt-1 text-[11px] leading-relaxed text-[#8A5A36]">Illustrative only: accuracy proxy = 100 × (1 − current loss / starting loss). It is not a measured result from my projects.</p>
+          <p class="px-1 pt-1 text-[11px] leading-relaxed text-[#8A5A36]">Educational example only: this uses a hand-defined loss function, not a model trained on my project data.</p>
         </div>
 
         <aside class="card-surface rounded-2xl p-5 sm:p-6 flex flex-col">
-          <div class="font-mono text-xs font-bold text-[#0F766E] uppercase tracking-wide">Applied AI &amp; data science</div>
+          <div class="font-mono text-xs font-bold text-[#0F766E] uppercase tracking-wide">Mathematical visualization</div>
           <h3 class="font-display text-xl font-bold text-[#3A2618] mt-2">The mathematics behind the motion</h3>
           <div class="mt-3 rounded-xl bg-[#101827] p-3 font-mono text-xs text-teal-100">L(θ₁, θ₂) = ½(1.1θ₁² + 0.45θ₂² + 0.5θ₁θ₂)</div>
           <p class="text-sm text-[#5C3D28] leading-relaxed mt-3">At each step, the parameters move opposite the loss gradient: θ ← θ − η∇L(θ). The learning rate η controls the step size.</p>
-          <p class="text-sm text-[#5C3D28] leading-relaxed mt-3">This visualization connects to my work with Python, PyTorch, feature scaling, and regression evaluation: understand the objective, inspect the updates, then assess the model.</p>
+          <p class="text-sm text-[#5C3D28] leading-relaxed mt-3">This interactive example illustrates parameter updates on a simple loss surface. It is a learning visualization, not a trained model or a project result.</p>
           <div class="mt-4 rounded-xl bg-[#EFECE4]/70 p-3">
             <div class="font-mono text-[10px] font-bold uppercase tracking-wide text-[#8A5A36]">What to notice</div>
             <ul class="mt-2 space-y-1.5 text-xs text-[#5C3D28]">
@@ -500,11 +397,10 @@
             </ul>
           </div>
           <div class="mt-auto pt-5 flex flex-wrap gap-2 font-mono text-[11px]">
-            <span class="px-2.5 py-1 rounded-lg bg-[#EFECE4] text-[#3A2618]">Python</span>
-            <span class="px-2.5 py-1 rounded-lg bg-[#EFECE4] text-[#3A2618]">PyTorch</span>
+            <span class="px-2.5 py-1 rounded-lg bg-[#EFECE4] text-[#3A2618]">Quadratic loss</span>
             <span class="px-2.5 py-1 rounded-lg bg-[#EFECE4] text-[#3A2618]">Gradient descent</span>
           </div>
-          <a href="#projects" class="mt-5 text-sm font-semibold text-[#0F766E] hover:underline underline-offset-4">Explore related projects →</a>
+          <a href="#projects" class="mt-5 text-sm font-semibold text-[#0F766E] hover:underline underline-offset-4">Explore my engineering projects →</a>
         </aside>
       </div>
     </div>
@@ -571,7 +467,7 @@
         <div class="card-surface rounded-2xl p-5">
           <h3 class="font-mono text-xs font-bold uppercase text-[#5C3D28] mb-3">AI &amp; Data Science</h3>
           <ul class="space-y-1.5 text-xs sm:text-sm text-[#3A2618]">
-            <li>• Python, PyTorch, Scikit-learn</li>
+            <li>• Python, Scikit-learn</li>
             <li>• Pandas, NumPy, SQL &amp; Analytics</li>
             <li>• Feature Scaling, Regression &amp; R²</li>
           </ul>
@@ -674,18 +570,15 @@
   <script>
     // --- INTERACTION STATE ---
     let projFilter = 'all';
-    let activeHop = 0;
-    let activeFrameType = 'tls';
     let spinDeg = 0;
     let lastReactionKey = 'hero';
 
     // --- ROBOT REACTIONS ---
     const robotReactions = {
-      hero: 'I build thoughtful systems across AI, data science, and cybersecurity.',
-      experience: 'Selected work combines applied research with practical engineering.',
+      hero: 'I study computer science and AI, with a focus on practical software and security.',
+      experience: 'Explore my work in mobile security, transaction simulation, and digital forensics.',
       education: 'A foundation in computer science, AI, and network security.',
-      packet: 'Explore how packets move across a simulated network.',
-      ai: 'Turning data and research into useful, reliable systems.',
+      ai: 'This gradient-descent animation illustrates how parameters move toward lower loss.',
       contact: 'Open to professional collaboration and opportunities.'
     };
 
@@ -703,92 +596,9 @@
     }
 
     function spinRobotOnClick() {
-      const order = ['hero', 'experience', 'education', 'packet', 'ai'];
+      const order = ['hero', 'experience', 'education', 'ai'];
       const next = order[(order.indexOf(lastReactionKey) + 1) % order.length];
       triggerRobotReaction(next);
-    }
-
-    // --- SIMULATED PACKET FRAMES & HOP TELEMETRY ---
-    const frameTemplates = {
-      tls: {
-        header: 'TLSv1.3 / TCP · SRC=10.20.1.14:51420 -> DST=203.0.113.42:443',
-        baseRtt: '12.4 ms',
-        f1: '• Module: Multi-App SSO & TLS Socket Auth (Bcrypt + B-Tree lookup)',
-        f2: '• Stack: Python, Linux (Ubuntu/Kali), Windows Server AD, pfSense'
-      },
-      dfir: {
-        header: 'DFIR_CHAIN / TCP · SRC=10.20.1.14:54810 -> DST=10.80.12.9:8545',
-        baseRtt: '18.7 ms',
-        f1: '• Module: Automated Forensic Triage + Ethereum/Ganache Evidence Hash',
-        f2: '• Tooling: Volatility 3, Velociraptor, YARA rules, SHA-256 verification'
-      },
-      ml: {
-        header: 'PYTORCH_RPC / TCP · SRC=10.20.1.14:59200 -> DST=10.80.12.9:8000',
-        baseRtt: '21.1 ms',
-        f1: '• Module: Predictive Regression & Data Pipeline (StandardScaler, R²)',
-        f2: '• Stack: Python, PyTorch, Pandas, NumPy, SQL, Flask simulator'
-      },
-      guundi: {
-        header: 'GUUNDI_SEC / HTTPS · SRC=10.20.1.14:60112 -> DST=203.0.113.42:443',
-        baseRtt: '14.9 ms',
-        f1: '• Module: Mobile Anti-Phishing & Fraud Defense (~300 daily users)',
-        f2: '• Context: West Africa mobile security & user-informed threat checks'
-      }
-    };
-
-    const hopDetails = [
-      { ttl: 'TTL = 64', state: 'STATE: ORIGIN_TX', desc: 'Hop 0: Originated at Institut 2iE / ESMT workstation (10.20.1.14)' },
-      { ttl: 'TTL = 63', state: 'STATE: EDGE_RBAC', desc: 'Hop 1: Passed edge policy, RBAC checks & TLS session verification' },
-      { ttl: 'TTL = 62', state: 'STATE: ENGINE_PROC', desc: 'Hop 2: Processed by AI / DFIR analysis node & integrity check' },
-      { ttl: 'TTL = 61', state: 'STATE: DELIVERED_ACK', desc: 'Hop 3: Delivered to demo endpoint (203.0.113.42) · ACK received' }
-    ];
-
-    let animProgress = 0;
-    let isTransmitting = false;
-
-    function selectFrameType(ft) {
-      activeFrameType = ft;
-      document.querySelectorAll('.ft-btn').forEach(btn => {
-        if (btn.dataset.ft === ft) {
-          btn.className = 'ft-btn px-3 py-1.5 rounded-lg bg-[#3A2618] text-white font-semibold';
-        } else {
-          btn.className = 'ft-btn px-3 py-1.5 rounded-lg bg-[#EFECE4] hover:bg-[#E2DBD0] text-[#5C3D28]';
-        }
-      });
-      refreshPacketDisplay();
-      triggerRobotReaction('packet');
-    }
-
-    function inspectHop(idx) {
-      activeHop = idx;
-      document.querySelectorAll('.hop-node').forEach((el, i) => {
-        if (i === idx) {
-          el.className = 'hop-node p-3.5 rounded-2xl bg-white border-2 border-[#5C3D28] text-left transition-all';
-        } else {
-          el.className = 'hop-node p-3.5 rounded-2xl bg-[#EFECE4]/70 hover:bg-white border border-[#D6C7B2] text-left transition-all';
-        }
-      });
-      refreshPacketDisplay();
-    }
-
-    function refreshPacketDisplay() {
-      const ft = frameTemplates[activeFrameType];
-      const hd = hopDetails[activeHop];
-      document.getElementById('frameHeaderBadge').textContent = ft.header;
-      document.getElementById('liveTtlBadge').textContent = hd.ttl;
-      document.getElementById('liveRttBadge').textContent = `RTT = ${ft.baseRtt}`;
-      document.getElementById('hopStateBadge').textContent = hd.state;
-      document.getElementById('packetField1').textContent = ft.f1;
-      document.getElementById('packetField2').textContent = ft.f2;
-      document.getElementById('packetField3').textContent = `• ${hd.desc}`;
-      document.getElementById('packetField4').textContent = '• Header Checksum: VERIFIED · Frame sequence intact';
-    }
-
-    function sendPacketFrame() {
-      isTransmitting = true;
-      animProgress = 0;
-      inspectHop(0);
-      triggerRobotReaction('packet');
     }
 
     // --- PROJECTS DATA ---
@@ -814,14 +624,14 @@
         detail: 'Streamlines memory and endpoint triage while recording cryptographic evidence hashes on-chain to preserve auditability.'
       },
       {
-        id: 'ml',
-        cat: 'ai',
-        badge: 'AI & SIMULATION · PYTORCH + FLASK',
-        title: 'PyTorch Regression & Transaction Simulator',
-        desc: 'Trained predictive regression models in PyTorch (StandardScaler, R² metric) and engineered a Python/Flask transaction simulator with RBAC and audit logs.',
-        stack: ['PyTorch', 'Pandas', 'NumPy', 'Flask', 'RBAC'],
-        diagram: `[Data / Transaction Stream] -> [StandardScaler + PyTorch] -> [R² Metric]\n                           -> [Flask Simulator + RBAC + Audit Log]`,
-        detail: 'Combines structured preprocessing and quantitative evaluation (R²) with safe simulation of transaction flows and access permissions.'
+        id: 'transactions',
+        cat: 'it',
+        badge: 'SYLVERSYS CONSULTING · PYTHON / FLASK',
+        title: 'Financial Transaction Simulator',
+        desc: 'Improved a Python/Flask simulator for financial transactions and blockchain-impact analysis; added audit logging and role-based access control (RBAC).',
+        stack: ['Python', 'Flask', 'RBAC', 'Audit logging'],
+        diagram: `[Python / Flask]  Financial transaction simulator\n[RBAC]            Role-based access control\n[Audit logging]   Recorded actions`,
+        detail: 'During my internship at Sylversys Consulting, I improved the simulator and added audit logging and role-based access control.'
       },
       {
         id: 'sso',
@@ -848,7 +658,7 @@
             <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
               ${p.stack.map(s => `<span class="px-2 py-0.5 rounded bg-[#EFECE4] text-[#3A2618]">${s}</span>`).join('')}
             </div>
-            <span class="font-mono text-xs font-semibold text-[#5C3D28]">Architecture ↗</span>
+            <span class="font-mono text-xs font-semibold text-[#5C3D28]">Details ↗</span>
           </div>
         </div>
       `).join('');
@@ -879,90 +689,6 @@
       const m = document.getElementById('archModal');
       m.classList.remove('hidden');
       m.classList.add('flex');
-    }
-
-    // --- WIRE TRANSMISSION CANVAS ---
-    const wireCanvas = document.getElementById('wireCanvas');
-    const wCtx = wireCanvas.getContext('2d');
-
-    function resizeWireCanvas() {
-      const dpr = window.devicePixelRatio || 1;
-      const w = wireCanvas.parentElement.clientWidth;
-      const h = wireCanvas.parentElement.clientHeight;
-      wireCanvas.width = w * dpr;
-      wireCanvas.height = h * dpr;
-      wireCanvas.style.width = w + 'px';
-      wireCanvas.style.height = h + 'px';
-      wCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-
-    function drawWireLoop() {
-      const w = wireCanvas.parentElement.clientWidth;
-      const h = wireCanvas.parentElement.clientHeight;
-      wCtx.clearRect(0, 0, w, h);
-
-      const padX = 44;
-      const midY = h / 2;
-      const span = w - padX * 2;
-
-      // Base Wire Line
-      wCtx.strokeStyle = '#D6C7B2';
-      wCtx.lineWidth = 2.5;
-      wCtx.beginPath();
-      wCtx.moveTo(padX, midY);
-      wCtx.lineTo(w - padX, midY);
-      wCtx.stroke();
-
-      // Hop Nodes along Wire
-      for (let i = 0; i < 4; i++) {
-        const x = padX + (span / 3) * i;
-        wCtx.beginPath();
-        wCtx.arc(x, midY, i === activeHop ? 9 : 6, 0, Math.PI * 2);
-        wCtx.fillStyle = i === activeHop ? '#5C3D28' : '#0F766E';
-        wCtx.fill();
-
-        wCtx.fillStyle = '#3A2618';
-        wCtx.font = 'bold 10px "JetBrains Mono", monospace';
-        wCtx.textAlign = 'center';
-        wCtx.fillText(`HOP ${i}`, x, midY + 23);
-      }
-
-      // Animated Packet Frame
-      if (isTransmitting) {
-        animProgress += 0.014;
-        if (animProgress >= 1) {
-          animProgress = 1;
-          isTransmitting = false;
-        }
-        const hopIdx = Math.min(3, Math.floor(animProgress * 3.99));
-        if (hopIdx !== activeHop) inspectHop(hopIdx);
-
-        const px = padX + span * animProgress;
-        wCtx.fillStyle = '#3A2618';
-        wCtx.strokeStyle = '#22D3EE';
-        wCtx.lineWidth = 1.5;
-        wCtx.beginPath();
-        wCtx.roundRect(px - 22, midY - 12, 44, 24, 6);
-        wCtx.fill();
-        wCtx.stroke();
-
-        wCtx.fillStyle = '#22D3EE';
-        wCtx.font = 'bold 9.5px "JetBrains Mono", monospace';
-        wCtx.textAlign = 'center';
-        wCtx.fillText(activeFrameType.toUpperCase(), px, midY + 3.5);
-      } else {
-        const px = padX + (span / 3) * activeHop;
-        wCtx.fillStyle = '#3A2618';
-        wCtx.beginPath();
-        wCtx.roundRect(px - 18, midY - 26, 36, 14, 4);
-        wCtx.fill();
-        wCtx.fillStyle = '#FBBF24';
-        wCtx.font = 'bold 8.5px "JetBrains Mono", monospace';
-        wCtx.textAlign = 'center';
-        wCtx.fillText('FRAME', px, midY - 16);
-      }
-
-      requestAnimationFrame(drawWireLoop);
     }
 
     const descentSteps = 36;
@@ -1111,8 +837,6 @@
       const x = from.x + (to.x - from.x) * easedFraction;
       const y = from.y + (to.y - from.y) * easedFraction;
       const loss = calculateLoss(x, y);
-      const startLoss = calculateLoss(descentStart.x, descentStart.y);
-      const accuracyProxy = Math.max(0, Math.min(100, (1 - loss / startLoss) * 100));
       const projected = projectLandscapePoint(x, y, loss);
       const passedPoints = descentPath.slice(0, step + 1).map(point => {
         const position = projectLandscapePoint(point.x, point.y, calculateLoss(point.x, point.y));
@@ -1127,7 +851,6 @@
       const iteration = Math.min(descentSteps, Math.floor(clampedProgress));
       document.getElementById('descentIteration').textContent = `${iteration} / ${descentSteps}`;
       document.getElementById('descentLoss').textContent = loss.toFixed(4);
-      document.getElementById('descentAccuracy').textContent = `${accuracyProxy.toFixed(1)}%`;
       document.getElementById('descentParams').textContent = `${x.toFixed(2)} · ${y.toFixed(2)}`;
 
       if (iteration !== lastAnnouncedIteration && (iteration % 5 === 0 || iteration === descentSteps)) {
@@ -1211,14 +934,9 @@
       });
     });
 
-    window.addEventListener('resize', resizeWireCanvas);
-
     window.onload = function () {
-      refreshPacketDisplay();
-      resizeWireCanvas();
       renderProjects();
       document.getElementById('currentYear').textContent = new Date().getFullYear();
-      drawWireLoop();
 
       const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!prefersReducedMotion && 'IntersectionObserver' in window) {
